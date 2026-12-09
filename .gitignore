@@ -1,0 +1,49 @@
+# Project Python virtual environment
+/sila/
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches and packaging
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Generated session logs, recordings and screenshots
+/output/
+*.log
+
+# CMake and native build artifacts
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.obj
+*.o
+*.exe
+*.pdb
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+*service-account*.json
+*.pem
+*.key
+
+# IDE and operating system files
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep source, documentation and trained model assets
